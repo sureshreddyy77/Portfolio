@@ -49,8 +49,8 @@ Update personal data in [`src/data/portfolio.js`](src/data/portfolio.js) first b
 - **Icons:** `lucide-react` + inline brand SVGs in [`src/components/SocialIcon.jsx`](src/components/SocialIcon.jsx) (note: `lucide-react` removed brand icons like `Github` and `Linkedin`)
 - **Linter:** `oxlint`
 - **Fonts (Google Fonts in `index.html`):**
-  - Hero `<h1>`: **Montserrat** Black Italic (`--font-strong`, Instagram Stories "Strong" style) — keep `Data Science` capitalized as **`Data Science`**
-  - Headings / UI Display: **Plus Jakarta Sans** (`--font-display`)
+  - Hero `<h1>` & section `<h2>` headings (`SectionHeading.jsx`): **Montserrat** Black Italic (`--font-strong`, Instagram Stories "Strong" style) — keep `Data Science` capitalized as **`Data Science`**, and add `pr-1` on italic gradient `<span>` accents so right edges never clip
+  - Card titles / UI Display: **Plus Jakarta Sans** (`--font-display`)
   - Body: **Inter** (`--font-sans`)
   - Code / labels: **JetBrains Mono** (`--font-mono`)
 

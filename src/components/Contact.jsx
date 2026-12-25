@@ -84,7 +84,7 @@ export function Contact({ onToast }) {
                 title={
                   <>
                     Let&apos;s{' '}
-                    <span className="text-accent-gradient font-bold">
+                    <span className="text-accent-gradient inline-block pr-1 font-black">
                       connect.
                     </span>
                   </>

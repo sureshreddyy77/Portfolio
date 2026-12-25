@@ -16,7 +16,7 @@ export function About() {
             title={
               <>
                 Learning the foundations of{' '}
-                <span className="text-accent-gradient font-bold">
+                <span className="text-accent-gradient box-decoration-clone pr-1 font-black">
                   code, math &amp; data.
                 </span>
               </>

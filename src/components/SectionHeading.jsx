@@ -28,7 +28,10 @@ export function SectionHeading({ index, eyebrow, title, subtitle, align = 'left'
         <span className="h-3 w-px bg-[var(--border-strong)]" />
         <span>{eyebrow}</span>
       </div>
-      <h2 className="text-[1.75rem] font-bold leading-[1.15] tracking-[-0.03em] text-[var(--fg)] sm:text-4xl lg:text-[2.65rem] lg:leading-[1.12]">
+      <h2
+        className="text-[1.6rem] font-black italic leading-[1.16] tracking-[-0.025em] text-[var(--fg)] sm:text-[2.15rem] lg:text-[2.45rem] lg:leading-[1.12]"
+        style={{ fontFamily: 'var(--font-strong)' }}
+      >
         {title}
       </h2>
       {subtitle && (
