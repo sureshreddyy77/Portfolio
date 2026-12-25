@@ -52,12 +52,15 @@ export function Hero({ onToast }) {
               </span>
             </div>
 
-            <h1 className="hero-stagger-2 text-[2.15rem] font-extrabold leading-[1.08] tracking-[-0.04em] text-[var(--fg)] sm:text-6xl lg:text-[4.15rem]">
+            <h1
+              className="hero-stagger-2 text-[1.95rem] font-black italic leading-[1.08] tracking-[-0.025em] text-[var(--fg)] sm:text-[3.35rem] lg:text-[3.65rem]"
+              style={{ fontFamily: 'var(--font-strong)' }}
+            >
               Hi, I&apos;m {personal.firstName}{' '}
               <span className="text-[var(--fg)]">{personal.lastName}.</span>
-              <span className="mt-1.5 block text-[1.48rem] font-semibold leading-[1.18] tracking-[-0.025em] text-[var(--fg-muted)] sm:mt-2 sm:text-[2.45rem] lg:text-[2.6rem]">
+              <span className="mt-2 block text-[1.28rem] font-extrabold italic leading-[1.2] tracking-[-0.02em] text-[var(--fg-muted)] sm:mt-2.5 sm:text-[2.15rem] lg:text-[2.25rem]">
                 Studying{' '}
-                <span className="text-accent-gradient font-bold">
+                <span className="text-accent-gradient inline-block pr-1 font-black">
                   Data Science
                 </span>{' '}
                 &amp; Python.
