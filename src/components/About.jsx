@@ -16,12 +16,9 @@ export function About() {
             title={
               <>
                 Learning the foundations of{' '}
-                <em
-                  className="text-accent-gradient font-normal italic tracking-normal"
-                  style={{ fontFamily: 'var(--font-serif)' }}
-                >
+                <span className="text-accent-gradient font-bold">
                   code, math &amp; data.
-                </em>
+                </span>
               </>
             }
           />

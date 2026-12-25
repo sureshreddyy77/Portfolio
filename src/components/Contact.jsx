@@ -84,12 +84,9 @@ export function Contact({ onToast }) {
                 title={
                   <>
                     Let&apos;s{' '}
-                    <em
-                      className="text-accent-gradient font-normal italic tracking-normal"
-                      style={{ fontFamily: 'var(--font-serif)' }}
-                    >
+                    <span className="text-accent-gradient font-bold">
                       connect.
-                    </em>
+                    </span>
                   </>
                 }
                 subtitle="Always happy to chat with fellow students, collaborators, and mentors about Python, data science, or future projects."

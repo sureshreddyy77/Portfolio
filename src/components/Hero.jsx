@@ -57,9 +57,9 @@ export function Hero({ onToast }) {
               <span className="text-[var(--fg)]">{personal.lastName}.</span>
               <span className="mt-1.5 block text-[1.48rem] font-semibold leading-[1.18] tracking-[-0.025em] text-[var(--fg-muted)] sm:mt-2 sm:text-[2.45rem] lg:text-[2.6rem]">
                 Studying{' '}
-                <em className="text-accent-gradient font-serif font-normal italic tracking-normal">
-                  data science
-                </em>{' '}
+                <span className="text-accent-gradient font-bold">
+                  Data Science
+                </span>{' '}
                 &amp; Python.
               </span>
             </h1>
