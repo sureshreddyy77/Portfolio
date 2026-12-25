@@ -45,7 +45,7 @@ export function Hero() {
               href="#timeline"
               className="inline-flex items-center gap-2 rounded-xl border border-zinc-200 bg-white px-5 py-3 text-sm font-semibold text-zinc-800 transition-colors hover:border-zinc-300 hover:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-zinc-700 dark:hover:bg-zinc-800"
             >
-              View experience
+              View education
               <ArrowDownRight className="h-4 w-4" />
             </a>
           </div>
@@ -77,7 +77,7 @@ export function Hero() {
               About Me
             </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
-              Crafting thoughtful software with clarity and care.
+              Learning the foundations of code, math, and data.
             </h2>
             <div className="mt-4 space-y-3 text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-400">
               {personal.about.map((paragraph, index) => (

@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import { Briefcase, GraduationCap, MapPin } from 'lucide-react'
+import { GraduationCap, MapPin, Rocket } from 'lucide-react'
 import { portfolioData } from '../data/portfolio'
 
 export function Timeline() {
-  const [activeTab, setActiveTab] = useState('experience')
+  const [activeTab, setActiveTab] = useState('education')
 
   const items =
-    activeTab === 'experience' ? portfolioData.experience : portfolioData.education
+    activeTab === 'education' ? portfolioData.education : portfolioData.milestones
 
   return (
     <section
@@ -20,10 +20,10 @@ export function Timeline() {
               Journey
             </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl dark:text-white">
-              Experience &amp; Education
+              Education &amp; Milestones
             </h2>
             <p className="mt-3 text-base text-zinc-600 dark:text-zinc-400">
-              A timeline of where I&apos;ve worked, learned, and grown.
+              Where I&apos;m studying and the early steps of my tech journey.
             </p>
           </div>
 
@@ -32,20 +32,6 @@ export function Timeline() {
             role="tablist"
             aria-label="Timeline filter"
           >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'experience'}
-              onClick={() => setActiveTab('experience')}
-              className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all ${
-                activeTab === 'experience'
-                  ? 'bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white'
-                  : 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-200'
-              }`}
-            >
-              <Briefcase className="h-4 w-4" />
-              Experience
-            </button>
             <button
               type="button"
               role="tab"
@@ -60,6 +46,20 @@ export function Timeline() {
               <GraduationCap className="h-4 w-4" />
               Education
             </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'milestones'}
+              onClick={() => setActiveTab('milestones')}
+              className={`inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all ${
+                activeTab === 'milestones'
+                  ? 'bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white'
+                  : 'text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-200'
+              }`}
+            >
+              <Rocket className="h-4 w-4" />
+              Milestones
+            </button>
           </div>
         </div>
 
@@ -72,11 +72,16 @@ export function Timeline() {
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div>
                     <h3 className="text-lg font-bold tracking-tight text-zinc-950 dark:text-white">
-                      {item.role || item.degree}
+                      {item.degree || item.title}
                     </h3>
                     <p className="mt-0.5 text-sm font-medium text-indigo-600 dark:text-indigo-400">
-                      {item.organization || item.institution}
+                      {item.institution || item.organization}
                     </p>
+                    {item.meta && (
+                      <p className="mt-1 font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                        {item.meta}
+                      </p>
+                    )}
                   </div>
 
                   <span className="rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 font-mono text-xs font-medium text-zinc-600 dark:border-zinc-800 dark:bg-zinc-950/70 dark:text-zinc-400">

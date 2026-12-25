@@ -44,8 +44,8 @@ export function Contact() {
               Let&apos;s connect
             </h2>
             <p className="mt-3 max-w-md text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Have a question, collaboration idea, or opportunity? Send a message or reach
-              out directly on any platform below.
+              Always happy to connect with fellow students, collaborators, and mentors for
+              learning, study projects, or future opportunities.
             </p>
 
             <div className="mt-8 rounded-2xl border border-zinc-200/80 bg-white p-5 dark:border-zinc-800/80 dark:bg-zinc-900/50">
